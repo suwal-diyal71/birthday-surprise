@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0d4">
+<title>Happy Birthday,...!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <section id="intro" class="screen active">
+    <div class="tiny">A little birthday surprise</div>
+    <h1>For ... ♡</h1>
+    <p>There's a little something waiting for you.</p>
+    <button class="envelope" id="envelope" aria-label="Open birthday letter">
+      <span class="env-body"></span><span class="env-flap"></span><span class="seal">♥</span>
+    </button>
+    <p class="tiny">Tap the letter to open</p>
+  </section>
+
+  <section id="letter" class="screen">
+    <div class="tiny">A letter, just for you</div>
+    <h1>Happy Birthday! 🎂</h1>
+    <div class="card wish">
+      <p>Dear ...,</p>
+      <p>Wishing you lots of happiness, good health, success, and beautiful moments in life. May this new year bring you many reasons to smile and wonderful things to look forward to.</p>
+      <p>Have a lovely birthday and a year full of good memories. ✨</p>
+      <p>Take care and enjoy your special day!</p>
+    </div>
+    <p><button id="toCake">There's cake, too →</button></p>
+  </section>
+
+  <section id="cake" class="screen">
+    <div class="tiny">One little birthday tradition</div>
+    <h1 id="cakeTitle">Make a wish ✨</h1>
+    <p class="instruction" id="instruction">Take a moment, make a wish, then tap to blow out the candles.</p>
+    <div class="cake-stage" id="cakeStage">
+      <svg class="cake-svg" viewBox="0 0 360 300" role="img" aria-label="A pink birthday cake with candles">
+        <ellipse cx="180" cy="257" rx="125" ry="18" fill="#d9b98d" opacity=".35"/>
+        <ellipse cx="180" cy="238" rx="118" ry="21" fill="#fff9ed" stroke="#e7c9a3" stroke-width="3"/>
+        <g class="cake-piece piece-left">
+          <path d="M76 151 Q180 181 284 151 L284 215 Q180 246 76 215Z" fill="#e9a18a" stroke="#bd7867" stroke-width="2"/>
+          <path d="M76 184 Q180 213 284 184 L284 198 Q180 228 76 198Z" fill="#fff0d7"/>
+          <path d="M76 151 Q180 181 284 151 L284 166 Q180 196 76 166Z" fill="#f6c6b5"/>
+          <path d="M76 151 C96 132 111 153 130 146 S164 158 180 149 S212 157 232 146 S269 155 284 151 L284 171 Q180 201 76 171Z" fill="#fff5e5" stroke="#dba38a" stroke-width="2"/>
+          <circle cx="111" cy="164" r="4" fill="#d96e74"/><circle cx="151" cy="174" r="4" fill="#d96e74"/><circle cx="207" cy="175" r="4" fill="#d96e74"/><circle cx="251" cy="164" r="4" fill="#d96e74"/>
+          <path d="M90 207 Q105 221 119 210 T150 213 T181 216 T212 213 T243 210 T270 207" fill="none" stroke="#fff0d7" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <g class="cake-piece piece-right">
+          <path d="M76 151 Q180 181 284 151 L284 215 Q180 246 76 215Z" fill="transparent"/>
+        </g>
+        <g id="candles">
+          <rect x="115" y="104" width="13" height="39" rx="3" fill="#f7d36e"/><path d="M121 105 v38" stroke="#fff4ca" stroke-width="3"/>
+          <rect x="146" y="91" width="13" height="43" rx="3" fill="#9ec6b0"/><path d="M152 92 v42" stroke="#e8f7e9" stroke-width="3"/>
+          <rect x="177" y="99" width="13" height="43" rx="3" fill="#e88d91"/><path d="M183 100 v42" stroke="#ffe0d9" stroke-width="3"/>
+          <rect x="208" y="91" width="13" height="43" rx="3" fill="#9ec6b0"/><path d="M214 92 v42" stroke="#e8f7e9" stroke-width="3"/>
+          <rect x="239" y="104" width="13" height="39" rx="3" fill="#f7d36e"/><path d="M245 105 v38" stroke="#fff4ca" stroke-width="3"/>
+          <g class="flame" id="f1"><path d="M121 102 C105 88 121 75 122 68 C136 85 135 94 121 102Z" fill="#f6a13c"/><path d="M122 98 C116 88 124 84 124 79 C132 91 129 96 122 98Z" fill="#fff1a8"/></g>
+          <g class="flame" id="f2"><path d="M152 89 C136 75 152 62 153 55 C167 72 166 81 152 89Z" fill="#f6a13c"/><path d="M153 85 C147 75 155 71 155 66 C163 78 160 83 153 85Z" fill="#fff1a8"/></g>
+          <g class="flame" id="f3"><path d="M183 97 C167 83 183 70 184 63 C198 80 197 89 183 97Z" fill="#f6a13c"/><path d="M184 93 C178 83 186 79 186 74 C194 86 191 91 184 93Z" fill="#fff1a8"/></g>
+          <g class="flame" id="f4"><path d="M214 89 C198 75 214 62 215 55 C229 72 228 81 214 89Z" fill="#f6a13c"/><path d="M215 85 C209 75 217 71 217 66 C225 78 222 83 215 85Z" fill="#fff1a8"/></g>
+          <g class="flame" id="f5"><path d="M245 102 C229 88 245 75 246 68 C260 85 259 94 245 102Z" fill="#f6a13c"/><path d="M246 98 C240 88 248 84 248 79 C256 91 253 96 246 98Z" fill="#fff1a8"/></g>
+        </g>
+        <g fill="#d47c70"><circle cx="97" cy="150" r="4"/><circle cx="134" cy="155" r="4"/><circle cx="171" cy="162" r="4"/><circle cx="218" cy="160" r="4"/><circle cx="262" cy="151" r="4"/></g>
+        <text x="180" y="286" text-anchor="middle" font-size="13" fill="#ad8c6e">made with a little birthday magic</text>
+      </svg>
+    </div>
+    <button id="blow">Blow out the candles 🕯️</button>
+    <button id="cut" class="hidden">Cut the cake 🍰</button>
+    <div id="final" class="card hidden" style="margin-top:20px">
+      <h2 style="font-weight:normal">Yay, cake time! 🎉</h2>
+      <p>Hope your day is full of smiles, laughter, and lovely little moments.</p>
+      <p><strong>Happy Birthday, ! 💗</strong></p>
+    </div>
+  </section>
+  <div class="foot">A small wish for your special day ♡</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
